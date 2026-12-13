@@ -22,6 +22,6 @@ We scored the recognizer ourselves before launch, using the standard chord-evalu
 
 Full band mixes have not been measured. Treat the result as a first draft and check it by ear. Details on the [about page](https://chordfinder.io/about).
 
-## Compared with other tools
+## More
 
-See the [Chordify alternative](https://chordfinder.io/chordify-alternative) page for how this free tool differs from Chordify and others.
+See the [chord finder from audio](https://chordfinder.io/song-to-chords) page for how to turn a song file into a chord timeline.

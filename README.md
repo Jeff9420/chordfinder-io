@@ -9,7 +9,7 @@
 
 ## How the song recognition works
 
-The recognizer is the published [BTC-ISMIR19](https://github.com/jayg996/BTC-ISMIR19-chord-recognition) chord model (MIT license), converted to run in the browser with ONNX Runtime Web. The audio is decoded and analyzed on your own device and is never sent to a server.
+The recognizer is the published [BTC-ISMIR19](https://github.com/jayg996/BTC-ISMIR19) chord model (MIT license), converted to run in the browser with ONNX Runtime Web. The audio is decoded and analyzed on your own device and is never sent to a server.
 
 ## Measured accuracy
 
